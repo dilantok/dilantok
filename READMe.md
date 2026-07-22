@@ -31,8 +31,7 @@ An interactive study companion built using an ESP32, a 128x64 OLED display, push
 Features a Pomodoro timer, pause and resume controls, customizable study durations via Bluetooth, audible session alerts, and a random exam fortune mode.
 
 🔗 **Repository:**  
-https://github.com/dilantok/Companion-Study-Timer
-
+https://github.com/dilantok/Study-Companion-Pomodoro-Timer
 ## 🤖 Coding & Robotics Journey
 
 🧠 Currently learning:
