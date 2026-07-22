@@ -24,28 +24,34 @@
 ---
 ## <img src="99039-chopper-happy.png" width="28" /> Featured Project
 
-### 🌸 Chopper Face – OLED Robotic Expression System 
+### ⏱️ Companion Study Timer – ESP32 Pomodoro System
 
-An interactive robotic face built using ESP32 and a 128x64 OLED display.  
-Features animated expressions, modular design, and embedded control logic.
+An interactive study companion built using an ESP32, a 128x64 OLED display, push buttons, BLE control, and a buzzer.
+
+Features a Pomodoro timer, pause and resume controls, customizable study durations via Bluetooth, audible session alerts, and a random exam fortune mode.
 
 🔗 **Repository:**  
-https://github.com/dilantok/Chopper-Face-Oled-Display  
+https://github.com/dilantok/Companion-Study-Timer
 
 ## 🤖 Coding & Robotics Journey
 
-
 🧠 Currently learning:
-- Python  
+
+- Python
 - C++
 - Java
-- Embedded Systems (ESP32 / Arduino)  
-- AI fundamentals  
+- Embedded Systems (ESP32 / Arduino)
+- Bluetooth Low Energy
+- AI fundamentals
 
 ⚙️ Future goals:
-- Master ROS2  
-- Combine hardware + machine learning  
-- Build expressive robotic companions  
+
+- Add automatic study and break cycles
+- Build a mobile application for BLE control
+- Improve the robotic companion interface
+- Master ROS2
+- Combine hardware with machine learning
+- Build expressive and interactive robotic companions
 
 ---
 
