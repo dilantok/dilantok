@@ -7,8 +7,7 @@
 
 </p>
   
-🎓 Computer Science & Artificial Intelligence  
-🤖 Future Robotics Software Engineer  
+🎓 Computer Science & Artificial Intelligence Student
 
 </div>
 
@@ -19,6 +18,7 @@
 🌊 I study Computer Science & AI  
 👩🏼‍💻 I love coding and turning ideas into real systems  
 🤖 I build embedded + AI mini robotics projects  
+🗂️ I like working with data using Python, SQL, and pandas  
 🎨 I love drawing and creating pixel art  
 
 ---
@@ -26,43 +26,43 @@
 
 ### ⏱️ Companion Study Timer – ESP32 Pomodoro System
 
-An interactive study companion built using an ESP32, a 128x64 OLED display, push buttons, BLE control, and a buzzer.
+An embedded systems project designed to make studying more interactive through a physical Pomodoro companion.
 
-Features a Pomodoro timer, pause and resume controls, customizable study durations via Bluetooth, audible session alerts, and a random exam fortune mode.
+Built with an ESP32, the device features a custom timer interface, configurable study sessions, audio notifications, and Bluetooth communication, bringing together hardware and software in a practical everyday application.
 
 🔗 **Repository:**  
 https://github.com/dilantok/Study-Companion-Pomodoro-Timer
+
 ## 🤖 Coding & Robotics Journey
 
-🧠 Currently learning:
+## Areas of Interest
 
-- Python
-- C++
-- Java
-- Embedded Systems (ESP32 / Arduino)
-- Bluetooth Low Energy
-- AI fundamentals
+- 🤖 Robotics
+- 🔌 Embedded systems
+- 🧠 Artificial intelligence
+- 📊 Data analysis
+- 💻 Software development
 
-⚙️ Future goals:
+## Future Goals
 
-- Add automatic study and break cycles
-- Build a mobile application for BLE control
-- Improve the robotic companion interface
-- Master ROS2
-- Combine hardware with machine learning
-- Build expressive and interactive robotic companions
-
+- 🤖 Learn more about robotics
+- 🔌 Get better at embedded systems and hardware
+- 🛠️ Build more software and hardware projects
+- 🧠 Explore how AI can be used in robotics
 ---
 
 ## 🍊 Tech Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Python-4da6ff?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ff69b4?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-ff914d?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ESP32-ff69b4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Robotics-4da6ff?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Pixel%20Art-ff69b4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
 
 ---
@@ -71,7 +71,7 @@ https://github.com/dilantok/Study-Companion-Pomodoro-Timer
 
 🎨 Sketching & digital illustration  
 🧩 Pixel art projects  
-🌐 Pixel Art Portfolio: https://www.pixilart.com/ddln  
+🌐 Pixel Art Website: https://www.pixilart.com/ddln  
 
 ---
 
