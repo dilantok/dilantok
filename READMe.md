@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb6d5,50:ff914d,100:ff4da6&height=230&section=header&text=Hi!%20I%20am%20Dilan%20✨&fontSize=38&fontColor=ffffff&animation=fadeIn&reversal=true" />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FF4DA6&center=true&vCenter=true&width=950&lines=Building+things+where+AI%2C+hardware+and+curiosity+meet+%E2%9C%A8" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FF4DA6&center=true&vCenter=true&width=950&lines=Curious+about+the+universe.+Building+things+along+the+way.+%E2%9C%A8" alt="Curious about the universe. Building things along the way." />
 
   🎓 Final-year Computer Science & Artificial Intelligence student at the University of Sussex
 </div>
