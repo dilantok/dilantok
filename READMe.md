@@ -12,7 +12,7 @@
 
 I like building things I can actually use, from tiny ESP32 projects to a Raspberry Pi astronomy companion. I'm especially interested in embedded systems, robotics and machine learning. I also draw pixel art, including the little avatar in Altean.
 
-For my final-year project, I'm working with the **ATLAS heavy neutral lepton (HNL) analysis team** on Run 3 research and exploring a machine learning approach to the analysis.
+For my final-year project, I'm working with the ATLAS heavy neutral lepton (HNL) analysis team on Run 3 research and exploring a machine learning approach to the analysis.
 
 ---
 
